@@ -70,8 +70,3 @@ Precision: 98.6%
 
 Recall: 98.4%
 
-⚠️ Disclaimer
-
-This tool is intended to assist poultry farmers and is not a replacement for professional veterinary advice. Always consult a vet before administering medication.
-
-Developed for Final Year Project (FYP)
